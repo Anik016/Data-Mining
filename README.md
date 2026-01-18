@@ -135,14 +135,6 @@ Edit `config.py` to customize:
 - Evaluation thresholds
 - Output directories
 
-## Team Members
-
-| Name | Role | Responsibilities |
-|------|------|-----------------|
-| Member 1 | Lead | Architecture, Integration |
-| Member 2 | Crawling | Data Collection, Preprocessing |
-| Member 3 | Models | Retrieval Implementation |
-| Member 4 | Evaluation | Metrics, Error Analysis |
 
 ## License
 
