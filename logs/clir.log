@@ -1,0 +1,13 @@
+2026-01-17 15:54:20,578 - src.query.translator - WARNING - deep_translator not available, falling back to dictionary
+2026-01-17 15:55:48,902 - src.query.translator - WARNING - deep_translator not available, falling back to dictionary
+2026-01-17 15:55:48,905 - src.query.translator - WARNING - deep_translator not available, falling back to dictionary
+2026-01-17 15:55:48,906 - src.query.query_expander - WARNING - NLTK not available, using static synonyms only
+2026-01-17 15:55:49,797 - src.query.ne_mapper - INFO - Loaded spaCy English model
+2026-01-17 15:55:49,797 - src.query.query_processor - INFO - Detected language: bangla (confidence: 1.00)
+2026-01-17 15:55:49,797 - src.query.query_processor - INFO - Translated query: Bangladesh Cricket টিম
+2026-01-17 15:58:03,598 - src.query.translator - INFO - Initialized Google Translator backend
+2026-01-17 15:58:05,833 - src.query.translator - INFO - Initialized Google Translator backend
+2026-01-17 15:58:05,836 - src.query.query_expander - WARNING - NLTK not available, using static synonyms only
+2026-01-17 15:58:05,838 - src.query.ne_mapper - WARNING - Could not load spaCy English model: No module named 'spacy'
+2026-01-17 15:58:05,839 - src.query.query_processor - INFO - Detected language: bangla (confidence: 1.00)
+2026-01-17 15:58:06,915 - src.query.query_processor - INFO - Translated query: Bangladesh cricket team

@@ -1,0 +1,19 @@
+query,doc_id,doc_url,language,relevant,relevance_score,annotator
+বাংলাদেশ ক্রিকেট,doc_bn_001,https://example.com/news/bn/1,bangla,yes,1.0,annotator1
+বাংলাদেশ ক্রিকেট,doc_bn_002,https://example.com/news/bn/2,bangla,yes,0.8,annotator1
+বাংলাদেশ ক্রিকেট,doc_en_001,https://example.com/news/en/1,english,yes,0.9,annotator1
+বাংলাদেশ ক্রিকেট,doc_bn_010,https://example.com/news/bn/10,bangla,no,0.1,annotator1
+Bangladesh cricket,doc_en_001,https://example.com/news/en/1,english,yes,1.0,annotator1
+Bangladesh cricket,doc_en_002,https://example.com/news/en/2,english,yes,0.8,annotator1
+Bangladesh cricket,doc_bn_001,https://example.com/news/bn/1,bangla,yes,0.9,annotator1
+শিক্ষা নীতি,doc_bn_020,https://example.com/news/bn/20,bangla,yes,1.0,annotator2
+শিক্ষা নীতি,doc_bn_021,https://example.com/news/bn/21,bangla,yes,0.7,annotator2
+শিক্ষা নীতি,doc_en_020,https://example.com/news/en/20,english,yes,0.8,annotator2
+education policy,doc_en_020,https://example.com/news/en/20,english,yes,1.0,annotator2
+education policy,doc_en_021,https://example.com/news/en/21,english,yes,0.6,annotator2
+education policy,doc_bn_020,https://example.com/news/bn/20,bangla,yes,0.7,annotator2
+জলবায়ু পরিবর্তন,doc_bn_030,https://example.com/news/bn/30,bangla,yes,1.0,annotator1
+জলবায়ু পরিবর্তন,doc_en_030,https://example.com/news/en/30,english,yes,0.9,annotator1
+climate change,doc_en_030,https://example.com/news/en/30,english,yes,1.0,annotator1
+climate change,doc_en_031,https://example.com/news/en/31,english,yes,0.7,annotator1
+climate change,doc_bn_030,https://example.com/news/bn/30,bangla,yes,0.8,annotator1
